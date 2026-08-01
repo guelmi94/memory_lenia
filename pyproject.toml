@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-lenia"
+version = "0.1.0"
+description = "Multi-channel Lenia (cue1 / creature / cue2) for studying growth and persistence under different training regimes."
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0",
+    "numpy",
+    "matplotlib",
+    "imageio",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

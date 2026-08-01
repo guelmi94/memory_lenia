@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+MEMORY_LENIA/*/
+!MEMORY_LENIA/.gitkeep
